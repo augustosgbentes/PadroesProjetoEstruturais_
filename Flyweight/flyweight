@@ -1,0 +1,18 @@
+Flyweight
+
+Flyweight é um padrão estrutural para economizar memória ao compartilhar objetos comuns entre muitas instâncias.
+
+
+Contexto
+Você possui um grande número de objetos muito semelhantes (ex.: árvores em um mapa, caracteres em um editor). Criar um objeto completo para cada instância consome muita memória.
+
+Problema
+Repetimos dados intrínsecos pesados (ex.: textura, cor, fonte), que poderiam ser compartilhados, multiplicando o uso de memória.
+
+Solução
+Divida o estado em:
+
+Intrínseco (compartilhado): armazenado no flyweight (ex.: tipo da árvore).
+
+Extrínseco (variável por instância): passado na chamada (ex.: posição x,y).
+Use uma FlyweightFactory para reutilizar objetos intrínsecos.

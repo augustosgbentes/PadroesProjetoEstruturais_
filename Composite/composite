@@ -1,0 +1,13 @@
+Composite
+
+
+Composite é um padrão estrutural usado para tratar objetos individuais e grupos de objetos da mesma forma.
+
+Contexto
+Você tem objetos individuais e composições de objetos (ex.: figuras e grupos de figuras) e quer tratá-los de maneira uniforme.
+
+Problema
+Sem uma interface comum, o cliente precisa distinguir entre “folha” e “composite”, complicando o código.
+
+Solução
+Criar uma interface Component com operações comuns. Leaf implementa diretamente; Composite armazena filhos e delega operações para eles.

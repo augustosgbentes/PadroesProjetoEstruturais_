@@ -1,0 +1,16 @@
+Bridge
+
+
+Bridge é um padrão estrutural que separa uma abstração da sua implementação, permitindo que ambas evoluam independentemente.
+
+
+
+
+Contexto
+Você tem uma abstração (ex.: controle remoto) que precisa funcionar com várias implementações (ex.: TV, Rádio). Ambas evoluem em ritmos diferentes.
+
+Problema
+Se você usar herança direta (ControleParaTV, ControleParaRadio, ControleAvancadoParaTV, …), o número de classes explode quando novas variações surgem.
+
+Solução
+Separar a Abstração da Implementação: a abstração mantém uma referência para um “implementor” (interface). Assim, você combina livremente controles e dispositivos.
